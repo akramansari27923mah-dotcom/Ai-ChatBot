@@ -100,6 +100,7 @@ const Onboarding = () => {
         <div className="flex justify-center flex-col w-full bg min-h-screen items-center p-4 gap-5">
 
             <h1 className="text-white md:text-3xl text-2xl font-bold">
+                <i className="ri-robot-2-line mr-2"></i>
                 Multipal-Models AI Chat
             </h1>
 
